@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-31T17:01:57.933Z",
+    "newJobs": 0,
+    "totalJobs": 704,
+    "usaJobs": 339,
+    "indiaJobs": 365,
+    "archivedJobs": 207,
+    "searchesRun": 59,
+    "searchErrors": 59,
+    "byCategory": {
+      "Quality Engineer": 509,
+      "Supplier Quality Engineer": 104,
+      "Launch Quality Engineer": 2,
+      "Lead Quality Engineer": 54,
+      "Assistant Manager Quality": 35
+    },
+    "bySource": {
+      "Indeed India": 168,
+      "Indeed USA": 306,
+      "LinkedIn": 33,
+      "Naukri.com": 197
+    },
+    "sources": [
+      "Indeed USA",
+      "Indeed India",
+      "LinkedIn",
+      "Glassdoor",
+      "Naukri.com"
+    ],
+    "status": "partial"
+  },
+  {
     "timestamp": "2026-12-30T19:31:29.833Z",
     "newJobs": 0,
     "totalJobs": 911,
@@ -2833,38 +2864,6 @@
       "Indeed USA": 75,
       "Indeed India": 40,
       "LinkedIn": 1
-    },
-    "sources": [
-      "Indeed USA",
-      "Indeed India",
-      "LinkedIn",
-      "Glassdoor",
-      "Naukri.com"
-    ],
-    "status": "partial"
-  },
-  {
-    "timestamp": "2026-08-26T09:45:21.878Z",
-    "newJobs": 0,
-    "totalJobs": 209,
-    "usaJobs": 141,
-    "indiaJobs": 68,
-    "archivedJobs": 0,
-    "searchesRun": 59,
-    "searchErrors": 59,
-    "byCategory": {
-      "Quality Engineer": 169,
-      "Supplier Quality Engineer": 26,
-      "Launch Quality Engineer": 1,
-      "Lead Quality Engineer": 10,
-      "Assistant Manager Quality": 3
-    },
-    "bySource": {
-      "Indeed USA": 122,
-      "Indeed India": 65,
-      "LinkedIn": 12,
-      "Naukri.com": 3,
-      "Glassdoor": 7
     },
     "sources": [
       "Indeed USA",
